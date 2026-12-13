@@ -1,0 +1,6 @@
+# manifesto de atualizacao do Fantom SkinsVRChat
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.0.exe -> 1.0.0
+version=1.0.0
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.0.exe
+notes=versao 1.0.0 - build inicial: browser de skins publicas do VRChat com busca online, catalogo local completo, favoritos, login na conta e troca de avatar no jogo.
+sha256=abf98682b5f1fef84b7d91facd454b3c7cffe532a7bf16a1f2bac04404f8e363
