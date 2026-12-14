@@ -1,7 +1,0 @@
-# manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.4.exe -> 1.0.4
-version=1.0.4
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/release/FantomSkinsVRChat_1.0.4.exe
-notes=versao 1.0.4 - atualizador com fallbacks PowerShell TLS 1.2 (manifesto e exe), barreira final de PE, launcher que assume a versao e apaga o antigo, e Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
-sha256=43031da18ce1b1409c5bb904759f6640bf568868e800f2e24bc909f0ec8ca4f0
-sig=OgWs8Ob7ikpRxWspzJR/xJQB/Gkn3MsPw0vBz7BB2jq38uuW+0tCp+lDSpMe8A464NAj2G1jJRtorDZSMqT6DQ==
