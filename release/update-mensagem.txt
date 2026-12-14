@@ -1,1 +1,1 @@
-versao 1.0.2 - atualizacao invisivel (sem janela de cmd), launcher assume a versao do motor, apaga o exe antigo ao atualizar e mantem Prismic com plataformas Quest/iOS, lista inicial sem termo e miniaturas pela API do VRChat.
+versao 1.0.3 - atualizador do Fantom OpenCode adaptado: fallback do manifesto e do exe via PowerShell com TLS 1.2 e barreira final que so aplica um exe PE valido.
