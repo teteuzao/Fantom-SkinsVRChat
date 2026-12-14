@@ -3,5 +3,5 @@
 version=1.0.1
 exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/release/FantomSkinsVRChat_1.0.1.exe
 notes=versao 1.0.1 - Prismic com plataformas Quest/iOS e lista inicial sem termo, miniaturas do Prismic pela API do VRChat quando logado, e publicador com fallback por git.
-sha256=7d107b50eb19c76643218ddbbce855be78a19194406203c9fb38c732a6f2ecdb
-sig=hkUDJC5ORSGnHS7BFPXq+tAB2aqTw+dIRtZeCgQPXduJQNrjKoBksfuzxcscd61VieeBNOEL5IjlX7qPq1y8AQ==
+sha256=47e3131c57a2e41d418d1320e95e9295af4509f85fe93d230e65587e01798e8a
+sig=OnwwAJQaDI4soZQT7C19MEECv+aM5c6FAB2krTHxt4YIAvQ8AB8zPPv4YskXvKV+kVJzEkPoCxFL+Dv/ryGJBg==
