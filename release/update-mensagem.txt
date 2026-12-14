@@ -1,1 +1,1 @@
-versao 1.0.1 - Prismic com plataformas Quest/iOS e lista inicial sem termo, miniaturas do Prismic pela API do VRChat quando logado, e publicador com fallback por git.
+versao 1.0.2 - atualizacao invisivel (sem janela de cmd), launcher assume a versao do motor, apaga o exe antigo ao atualizar e mantem Prismic com plataformas Quest/iOS, lista inicial sem termo e miniaturas pela API do VRChat.

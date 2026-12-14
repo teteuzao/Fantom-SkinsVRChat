@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.1.exe -> 1.0.1
-version=1.0.1
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/release/FantomSkinsVRChat_1.0.1.exe
-notes=versao 1.0.1 - Prismic com plataformas Quest/iOS e lista inicial sem termo, miniaturas do Prismic pela API do VRChat quando logado, e publicador com fallback por git.
-sha256=47e3131c57a2e41d418d1320e95e9295af4509f85fe93d230e65587e01798e8a
-sig=OnwwAJQaDI4soZQT7C19MEECv+aM5c6FAB2krTHxt4YIAvQ8AB8zPPv4YskXvKV+kVJzEkPoCxFL+Dv/ryGJBg==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.2.exe -> 1.0.2
+version=1.0.2
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/release/FantomSkinsVRChat_1.0.2.exe
+notes=versao 1.0.2 - atualizacao invisivel (sem janela de cmd), launcher assume a versao do motor, apaga o exe antigo ao atualizar e mantem Prismic com plataformas Quest/iOS, lista inicial sem termo e miniaturas pela API do VRChat.
+sha256=b85786008e35112a04fb0c8998d3be41bb121a7db59572a5a9768b4a71dd9bd4
+sig=lkxavJc5GkVJgt7xQ/PNQ1XJhp6EInVY2EE/x6JKaRQvwEh7THM/HBldCMHwpg2Qs8ejHnp5kcIpaoCtO9ClBg==
