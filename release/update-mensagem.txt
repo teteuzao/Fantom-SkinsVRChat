@@ -1,1 +1,1 @@
-versao 1.0.3 - atualizador do Fantom OpenCode adaptado: fallback do manifesto e do exe via PowerShell com TLS 1.2 e barreira final que so aplica um exe PE valido.
+versao 1.0.4 - atualizador com fallbacks PowerShell TLS 1.2 (manifesto e exe), barreira final de PE, launcher que assume a versao e apaga o antigo, e Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
