@@ -1,1 +1,1 @@
-versao 1.0.0 - catalogo global de avatares (AviSeek, NekoSuneVR, VRCDB, PAW, avtr.icu, avtrDB e a base Prismic do mapa Prismic's Avatar Search), favoritos com exportacao JSON/CSV, login VRChat com 2FA e troca de avatar, e canal de atualizacao automatica.
+versao 1.0.1 - Prismic com plataformas Quest/iOS e lista inicial sem termo, miniaturas do Prismic pela API do VRChat quando logado, e publicador com fallback por git.
