@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.1.exe -> 1.0.1
-version=1.0.1
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.1.exe
-notes=versao 1.0.1 - correcao da fonte Prismic: o primeiro carregamento da base (mais de 1 milhao de avatares) bloqueia o servidor por alguns segundos e o launcher acabava fechando o app no meio. O health check agora espera o tempo necessario e o programa continua aberto. Mantem o fechamento blindado (ao fechar a janela o motor morre por caminho e o exe libera para apagar em menos de 1 segundo), o updater testado de ponta a ponta (manifesto assinado, sha256 do launcher, motor embutido instalado no cache e launcher antigo removido), o layout do repo no formato do fantom-updates (exe e manifesto na raiz, alias release para instalacoes antigas), os fallbacks PowerShell TLS 1.2 e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
-sha256=0340b1813677a33ca9aff7ebc33f557b296a4adecd845a4a0045ee3c724c875d
-sig=rMHb6T7Fa5+ea49giEuHsQsmh27k1UjE6aehqhobxTpLVg9berZQ3r0dnNzA2woGypOs7oDatCyF5saK/o9jCw==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.2.exe -> 1.0.2
+version=1.0.2
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.2.exe
+notes=versao 1.0.2 - motor morre sempre junto com o programa: o launcher passa o proprio PID ao motor e o motor monitora esse PID; se o launcher fechar por qualquer motivo (fechamento normal, crash ou kill abrupto), o motor percebe em ate 2 segundos e encerra sozinho, sem ficar orfao segurando o exe. O motor antigo aberto direto tambem e apagado no handoff para o launcher novo. Mantem o health check tolerante ao parse do Prismic, o fechamento blindado (o exe libera para apagar em menos de 1 segundo), o updater testado de ponta a ponta (manifesto assinado, sha256 do launcher, motor embutido no cache e launcher antigo removido), o layout do repo no formato do fantom-updates, os fallbacks PowerShell TLS 1.2 e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
+sha256=65f532923105af2aa71408e574a464f9142adb2d2c50c178cd8303499cca08c1
+sig=60S5wzlc38C9lz5rqM7we04RlYbNtDWZ1G5JyilHCO7BfzMPLxTmSWfy9EEFM7kP7G52mXP8MK30TlX9msjBCA==
