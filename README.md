@@ -4,7 +4,7 @@ Repositorio de update do **Fantom SkinsVRChat**.
 
 ## Arquivos
 
-- `FantomSkinsVRChat_1.0.0.exe` - build atual (a versao vale pelo nome do arquivo)
+- `FantomSkinsVRChat_1.0.2.exe` - build atual (a versao vale pelo nome do arquivo)
 - `fantom-skins-version.txt` - manifesto de atualizacao (assinado Ed25519)
 - `release/fantom-skins-version.txt` - alias para instalacoes antigas
 
