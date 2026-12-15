@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.3.exe -> 1.0.3
-version=1.0.3
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.3.exe
-notes=versao 1.0.3 - atualizacao de teste do canal com fechamento rapido: quando a janela do site e fechada (X), o registro do launcher nao segura mais o motor - o site assume o controle e o motor encerra em cerca de 4 segundos (antes esperava ate 25 segundos pelo registro do launcher expirar). O launcher recolhe tudo logo em seguida. Mantem o motor que morre sempre junto com o programa (watchdog pelo PID do launcher, encerra em ate 2 segundos mesmo em crash ou kill abrupto), o health check tolerante ao parse da base Prismic, o fechamento blindado (o exe libera para apagar em menos de 1 segundo), o updater com manifesto assinado Ed25519 e fallbacks PowerShell TLS 1.2, o layout do repo no formato do fantom-updates e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
-sha256=8361d1cd6dfc2de6e148178c40b6822a7f0028eb23858dbd7cd3ecd22286d88c
-sig=RPN0A+o3UCbT4BZV1N7FjqOwrSW6GbdfzdH/9s1IiWCETEjZRQQZr7evP2ABSFidSnkmajBwtCiMcs1PwZZABA==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.4.exe -> 1.0.4
+version=1.0.4
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.4.exe
+notes=versao 1.0.4 - fechamento rapido quando o site fecha (correcao para quem ja estava na 1.0.3): ao fechar a janela do site (X), o registro do launcher nao segura mais o motor - o site assume o controle e o motor encerra em cerca de 4 segundos. Mantem o motor que morre sempre junto com o programa (watchdog pelo PID do launcher, encerra em ate 2 segundos mesmo em crash ou kill abrupto), o health check tolerante ao parse da base Prismic, o fechamento blindado (o exe libera para apagar em menos de 1 segundo), o updater com manifesto assinado Ed25519 e fallbacks PowerShell TLS 1.2, o layout do repo no formato do fantom-updates e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
+sha256=0c91a87b5009a0ea7d7dcaaae701a49a7993bfe4fcb34b87fc233c4e2ed1d4d2
+sig=6/LTVvS9F/eKlssO0sHFZ3vNDUVi0emKBkf+rA4O6xkfPjDkYhFXz3jXJc545VtuGCkot8+HYBACzb3dWohNDQ==
