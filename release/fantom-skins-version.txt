@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.4.exe -> 1.0.4
-version=1.0.4
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.4.exe
-notes=versao 1.0.4 - fechamento rapido quando o site fecha (correcao para quem ja estava na 1.0.3): ao fechar a janela do site (X), o registro do launcher nao segura mais o motor - o site assume o controle e o motor encerra em cerca de 4 segundos. Mantem o motor que morre sempre junto com o programa (watchdog pelo PID do launcher, encerra em ate 2 segundos mesmo em crash ou kill abrupto), o health check tolerante ao parse da base Prismic, o fechamento blindado (o exe libera para apagar em menos de 1 segundo), o updater com manifesto assinado Ed25519 e fallbacks PowerShell TLS 1.2, o layout do repo no formato do fantom-updates e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
-sha256=ddddd39978c9b2aa40a5d9d0979e27f4d95afd23034f6843110fb43d26e13caf
-sig=A9U+aMBs2OuwKrtApOm+RlNspCbvqTuy6MlGSa7Xk7QUvBIMYCwKCzQqf6HmpPwFbjjMsQpE2d2RScMtM6pbBw==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.0.exe -> 1.0.0
+version=1.0.0
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.0.exe
+notes=versao 1.0.0 - versao inicial do Fantom SkinsVRChat: busca de skins e avatares publicos do VRChat (AviSeek, NekoSuneVR e Prismic com plataformas PC/Quest/iOS e miniaturas pela API do VRChat), catalogo local no navegador, favoritos, login VRChat com a opcao lembrar de mim, configuracoes e sobre. O app abre em janela propria (Edge/Chrome app) e fecha o servidor junto com a janela; o motor sempre morre junto com o programa (watchdog pelo PID do launcher, encerra em ate 2 segundos mesmo em crash ou kill abrupto; X no site derruba o motor em cerca de 4 segundos). Atualizacao automatica com manifesto assinado Ed25519, verificacao de sha256 e instalacao pelo launcher novo (apaga o antigo).
+sha256=38440e9bb1a16c6bf9946ee98d34764946e210a9cf7e240a28f6df3fe9ffaf78
+sig=pQIIfO4R/EZxZXE+GenJ5y9YH+w0y24TcdXkf67N1kLdzeAcuIso3i64vjLwPuYxwGt/ylBui87R0G2I2Wy9Ag==
