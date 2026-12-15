@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.0.exe -> 1.0.0
-version=1.0.0
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.0.exe
-notes=versao 1.0.0 - versao inicial do Fantom SkinsVRChat: busca de skins e avatares publicos do VRChat (AviSeek, NekoSuneVR e Prismic com plataformas PC/Quest/iOS e miniaturas pela API do VRChat), catalogo local no navegador, favoritos, login VRChat com a opcao lembrar de mim, configuracoes e sobre. O app abre em janela propria (Edge/Chrome app) e fecha o servidor junto com a janela; o motor sempre morre junto com o programa (watchdog pelo PID do launcher, encerra em ate 2 segundos mesmo em crash ou kill abrupto; X no site derruba o motor em cerca de 4 segundos). Atualizacao automatica com manifesto assinado Ed25519, verificacao de sha256 e instalacao pelo launcher novo (apaga o antigo).
-sha256=38440e9bb1a16c6bf9946ee98d34764946e210a9cf7e240a28f6df3fe9ffaf78
-sig=pQIIfO4R/EZxZXE+GenJ5y9YH+w0y24TcdXkf67N1kLdzeAcuIso3i64vjLwPuYxwGt/ylBui87R0G2I2Wy9Ag==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.1.exe -> 1.0.1
+version=1.0.1
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.1.exe
+notes=versao 1.0.1 - fix das fontes extras: NekoSuneVR nao da mais erro sem termo de busca; PAW, avtr.icu e avtrDB voltaram a carregar (User-Agent proprio por fonte: o avtr.icu exige UA browser-like com nome/versao/contato e o avtrDB recusa UA de browser); o site avisa 'digite um termo de busca' nessas fontes quando o campo esta vazio.
+sha256=a2fb7d2c08f56ea2f124e13130d85177b6ee50e88ccb80b5ac438c8973a7fda5
+sig=eM82m1iIY/NamwrJWtQGAMpbQQ/eZE7CkI2WMaLZIXPB014fboitQ0yPf42+Ryum0UiEr3TFGi9NrLW7TWPNDg==
