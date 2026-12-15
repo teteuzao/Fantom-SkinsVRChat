@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.0.exe -> 1.0.0
-version=1.0.0
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.0.exe
-notes=versao 1.0.0 - atualizador corrigido: o script de troca sobrevive ao fechamento do motor, a atualizacao instala o motor embutido do exe baixado (sem loop de janelas) e o launcher so aplica quando sabe instalar. Mantem o layout do repo no formato do fantom-updates (exe e manifesto na raiz, alias release para instalacoes antigas), o manifesto assinado com o hash do launcher publicado, o atualizador com fallbacks PowerShell TLS 1.2 e barreira final de PE, e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
-sha256=9442ed6736933fdd74ff037d40f442c53be2eb425c1616fa75105201b8dc197b
-sig=t+uCXZTqeuBfxH7/+aC4zMXhY2tqO/i3rqqrwkl1Zj9JukVpIMVR4KmwyVr+U8Hn6UfTYTlJcJQEMBJ9UnkkBw==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.1.exe -> 1.0.1
+version=1.0.1
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.1.exe
+notes=versao 1.0.1 - teste real da atualizacao automatica pelo GitHub: o launcher 1.0.0 publicado baixa e instala esta versao sozinho (manifesto assinado, sha256 do launcher, script de troca que sobrevive ao fechamento do motor, motor embutido instalado no cache e launcher antigo removido). Mantem o layout do repo no formato do fantom-updates (exe e manifesto na raiz, alias release para instalacoes antigas), o updater com fallbacks PowerShell TLS 1.2 e barreira final de PE, e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
+sha256=38c35f460a6b5f9c47e0490e09843486cd1b587560e8a9a81fc799a30fb3cf48
+sig=p0pZ5nlr64XulkBZzL8Nz4wAwzkVI2DpejguEczZkKdP6hbj7D/oA5zYdRjX8S3AYuh9doz5nf3YvyYsXg+kCA==
