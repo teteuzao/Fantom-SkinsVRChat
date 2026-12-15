@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.1.exe -> 1.0.1
-version=1.0.1
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.1.exe
-notes=versao 1.0.1 - fix das fontes extras + aba Conta VRChat (amigos online/offline, o avatar em uso de cada um e o seu avatar com status publico/privado) e busca inteligente com o botao IA (sinonimos PT/EN, tolera erro de digitacao e re-rank por nome/tags/autor). NekoSuneVR nao da mais erro sem termo de busca; PAW, avtr.icu e avtrDB voltaram a carregar com User-Agent proprio por fonte; o site avisa 'digite um termo de busca' nessas fontes quando o campo esta vazio. | corrigido: a lista de amigos usa o endpoint oficial /auth/user/friends (online/active + offline) e mostra o avatar atual de cada amigo; a busca anterior por lote (/users?userIds=) voltava vazia na API.
-sha256=b8052b10f3de07bbd505bf2f7cfd269d61b9b4e355f62eee0ccc3ccc5801394f
-sig=8b3IJ82IBQgoHbL2QdMNZeZxy/hYJWJVuWuKhRQ6rKo6fXcKFBMtRHa1FwHg0sdxl1eP8+gwAZoUkrdf9k0XAw==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.2.exe -> 1.0.2
+version=1.0.2
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.2.exe
+notes=versao 1.0.2 - aba Conta VRChat: campo de busca na lista de amigos (filtra por nome, status e tags, combina com o filtro so online) e a lista mostra todos os amigos da conta (online/active + offline via /auth/user/friends). Botao SKIN em cada amigo: procura o avatar em uso pelo fileId da imagem (avtrDB/VRCX provider) e confirma o status na API oficial; quando o avatar e privado ou nao esta nos bancos, abre a busca inteligente com os semelhantes.
+sha256=fa5c79ca473d3fe73706e1b2bf95475f4c54188d96f373c5088788a5ce4fcb8f
+sig=3B3E9cJZ2U05O6nwSTzTo52g2z7ySkTGtbcsMRIH45QJHOpw5iuPOJ7bzKQmd01tNNF5b3b2iIaT8LOaYQgqBQ==
