@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.0.exe -> 1.0.0
-version=1.0.0
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.0.exe
-notes=versao 1.0.0 - build de entrega com o fechamento blindado: ao fechar a janela o programa mata o motor por caminho (cobre instancia anterior na porta e o fechamento durante a subida) e o exe libera para apagar em menos de 1 segundo. Mantem o updater testado de ponta a ponta (manifesto assinado, sha256 do launcher, script de troca que sobrevive ao fechamento do motor, motor embutido instalado no cache e launcher antigo removido), o layout do repo no formato do fantom-updates (exe e manifesto na raiz, alias release para instalacoes antigas), os fallbacks PowerShell TLS 1.2 e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
-sha256=55bfb605d9b782d076003fcb4eba445b3a94d49be1e1dbd637be344514011152
-sig=QRmRtYdK7w62ayO35imQPwjbIJ7UBPUGGUlJv1uvEtwbSpb6Wnal8P6Wo8q9Kn+RFiryLAs6CiHe5GzY8sBzDg==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.1.exe -> 1.0.1
+version=1.0.1
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.1.exe
+notes=versao 1.0.1 - correcao da fonte Prismic: o primeiro carregamento da base (mais de 1 milhao de avatares) bloqueia o servidor por alguns segundos e o launcher acabava fechando o app no meio. O health check agora espera o tempo necessario e o programa continua aberto. Mantem o fechamento blindado (ao fechar a janela o motor morre por caminho e o exe libera para apagar em menos de 1 segundo), o updater testado de ponta a ponta (manifesto assinado, sha256 do launcher, motor embutido instalado no cache e launcher antigo removido), o layout do repo no formato do fantom-updates (exe e manifesto na raiz, alias release para instalacoes antigas), os fallbacks PowerShell TLS 1.2 e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
+sha256=0340b1813677a33ca9aff7ebc33f557b296a4adecd845a4a0045ee3c724c875d
+sig=rMHb6T7Fa5+ea49giEuHsQsmh27k1UjE6aehqhobxTpLVg9berZQ3r0dnNzA2woGypOs7oDatCyF5saK/o9jCw==
