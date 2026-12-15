@@ -3,5 +3,5 @@
 version=1.0.4
 exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.4.exe
 notes=versao 1.0.4 - fechamento rapido quando o site fecha (correcao para quem ja estava na 1.0.3): ao fechar a janela do site (X), o registro do launcher nao segura mais o motor - o site assume o controle e o motor encerra em cerca de 4 segundos. Mantem o motor que morre sempre junto com o programa (watchdog pelo PID do launcher, encerra em ate 2 segundos mesmo em crash ou kill abrupto), o health check tolerante ao parse da base Prismic, o fechamento blindado (o exe libera para apagar em menos de 1 segundo), o updater com manifesto assinado Ed25519 e fallbacks PowerShell TLS 1.2, o layout do repo no formato do fantom-updates e o Prismic com plataformas Quest/iOS e miniaturas pela API do VRChat.
-sha256=7b75be264015f34588c559c64da1a8fa67c36b53d99c87adcdde70140b73b074
-sig=DxiSlV9j+ZNkzV8jt7Nt1u3GpqX1aQkzPItJVjBfVL7+S1nj5qIfqvQequcq+aAnBG69JQV75H1f/q7gKDU9Aw==
+sha256=586f7de565c30e6fdc42e8d842f5c6137782e0e065781c1c7653d8bc0f7bba1b
+sig=LgHqnMSla+AYBGSriVPsgxZ5ECQYvD5PsTre0tVwJ4molBxR4eWYrBp8B+Ne9TzQHhsGeufwBiVif6cHeHIBBg==
