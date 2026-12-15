@@ -2,6 +2,6 @@
 # a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.1.exe -> 1.0.1
 version=1.0.1
 exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.1.exe
-notes=versao 1.0.1 - fix das fontes extras + aba Conta VRChat (amigos online/offline, o avatar em uso de cada um e o seu avatar com status publico/privado) e busca inteligente com o botao IA (sinonimos PT/EN, tolera erro de digitacao e re-rank por nome/tags/autor). NekoSuneVR nao da mais erro sem termo de busca; PAW, avtr.icu e avtrDB voltaram a carregar com User-Agent proprio por fonte; o site avisa 'digite um termo de busca' nessas fontes quando o campo esta vazio.
-sha256=238776eaa833a70189b26c4fdd0fdd8827333b837521326ea8de6ef871e440f0
-sig=BWIOHyFaST9UJ9a0HDFZb03o7YGuaB7p2wU2WG+MXfhiT46DA3wcVp+vxg0OGzM1XjKDA3L+FTSg0AtzndABDA==
+notes=versao 1.0.1 - fix das fontes extras + aba Conta VRChat (amigos online/offline, o avatar em uso de cada um e o seu avatar com status publico/privado) e busca inteligente com o botao IA (sinonimos PT/EN, tolera erro de digitacao e re-rank por nome/tags/autor). NekoSuneVR nao da mais erro sem termo de busca; PAW, avtr.icu e avtrDB voltaram a carregar com User-Agent proprio por fonte; o site avisa 'digite um termo de busca' nessas fontes quando o campo esta vazio. | corrigido: a lista de amigos usa o endpoint oficial /auth/user/friends (online/active + offline) e mostra o avatar atual de cada amigo; a busca anterior por lote (/users?userIds=) voltava vazia na API.
+sha256=b8052b10f3de07bbd505bf2f7cfd269d61b9b4e355f62eee0ccc3ccc5801394f
+sig=8b3IJ82IBQgoHbL2QdMNZeZxy/hYJWJVuWuKhRQ6rKo6fXcKFBMtRHa1FwHg0sdxl1eP8+gwAZoUkrdf9k0XAw==
