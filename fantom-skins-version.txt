@@ -1,7 +1,7 @@
 # manifesto de atualizacao do Fantom SkinsVRChat
-# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.2.exe -> 1.0.2
-version=1.0.2
-exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.2.exe
-notes=versao 1.0.2 - aba Conta VRChat: campo de busca na lista de amigos (filtra por nome, status e tags, combina com o filtro so online) e a lista mostra todos os amigos da conta (online/active + offline via /auth/user/friends). Botao SKIN em cada amigo: procura o avatar em uso pelo fileId da imagem (avtrDB/VRCX provider) e confirma o status na API oficial; quando o avatar e privado ou nao esta nos bancos, abre a busca inteligente com os semelhantes.
-sha256=fa5c79ca473d3fe73706e1b2bf95475f4c54188d96f373c5088788a5ce4fcb8f
-sig=3B3E9cJZ2U05O6nwSTzTo52g2z7ySkTGtbcsMRIH45QJHOpw5iuPOJ7bzKQmd01tNNF5b3b2iIaT8LOaYQgqBQ==
+# a versao vale pelo NOME do exe: FantomSkinsVRChat_1.0.3.exe -> 1.0.3
+version=1.0.3
+exe=https://raw.githubusercontent.com/teteuzao/Fantom-SkinsVRChat/refs/heads/main/FantomSkinsVRChat_1.0.3.exe
+notes=versao 1.0.3 - contador de uso silencioso no PC (mesmo Worker do app Android; o PC aparece como PC x64 na mesma lista do painel) + painel nativo em tools\painel-uso; filtros de plataforma/tag/autor/ordenacao valendo em todas as fontes e na busca inteligente (com termo e no aleatorio); botao recarregar no topo e busca sem termo mostrando avatares aleatorios em todas as fontes; inclui a aba Conta VRChat, busca de amigos, SKIN do amigo e Prismic da 1.0.2.
+sha256=4c97d820557d7af8433de9eb3f33c1021f8f8395f3ec94848a0c90b462cfbba1
+sig=+a03U2AnNDmD4IHpY4HaU3xQGyvuCEmjsTyudQMKk0uD0g61vUVGE49LnZqSBkN6KF3KUSxmc1w0RjZYfQluDw==
