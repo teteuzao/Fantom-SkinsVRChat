@@ -92,19 +92,7 @@ serve para ver amigos e aplicar um avatar na sua sessão.
 - O botão "Abrir site"/ENTRAR abre o site em janela app (Edge/Chrome com perfil
   dedicado em `%LOCALAPPDATA%\fantom-skins\browser`); aba comum só como fallback.
 
-### Contador de uso silencioso e painel
 
-- O app envia um ping anônimo ao Worker Cloudflare
-  `fantom-telemetry.mateusdeabreu084.workers.dev` (o mesmo do app Android; o PC
-  aparece como `PC x64` na mesma lista): id aleatório `dev-`+32 hex guardado em
-  `%LOCALAPPDATA%\fantom-skins\device-id.json`, versão do app, arquitetura (`PC x64`
-  ou `PC arm64`) e sistema (`Windows 11/10` + release). Um ping ao abrir e depois no
-  máximo 1 por hora; falha é ignorada. Sem Worker configurado, cai no contador
-  diário do abacus (`teteuzao-fantom-pc`).
-- Painel nativo opcional no PC (`PainelFantomPC.exe`, WinForms, feito na pasta do
-  projeto, fora do repo público): cards de aparelhos/ativos 5 min, 1h, 24h, 7 dias,
-  30 dias e lista por aparelho (status online/ativo/recente/offline, dispositivo,
-  sistema, versão, última/primeira vez, pings e id).
 
 ### Privacidade e segurança
 
