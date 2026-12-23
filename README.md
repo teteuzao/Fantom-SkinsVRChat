@@ -1,5 +1,8 @@
 # Fantom SkinsVRChat — PC (Windows)
 
+- link para adroid: https://github.com/teteuzao/Fantom_SkinsVRChat_android
+
+  
 Repositório de distribuição e atualização do **Fantom SkinsVRChat para Windows**.
 Aqui ficam apenas o executável, o manifesto assinado, o alias de compatibilidade e
 este README. O código-fonte do programa é privado e não fica neste repositório.
